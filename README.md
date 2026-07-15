@@ -11,11 +11,11 @@ This system automatically analyzes student feedback from online courses to under
 The dataset includes feedback in **English, Urdu, and Roman Urdu** (often mixed within a single sentence), reflecting real-world language usage in South Asian educational contexts.
 
 ## Why this approach?
-  · Works well with small datasets
-  · Interpretable (we can see which words drive predictions)
-  · Handles mixed-language through character-level features
-  · Fast training and inference
-  · No GPU required
+Works well with small datasets
+Interpretable (we can see which words drive predictions)
+Handles mixed-language through character-level features
+Fast training and inference
+No GPU required
 
 ## Architecture
 
