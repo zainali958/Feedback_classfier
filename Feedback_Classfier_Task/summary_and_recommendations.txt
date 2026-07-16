@@ -1,0 +1,15 @@
+
+Key Findings:
+1. Mixed-language feedback (Urdu/Roman Urdu/English) is handled reasonably well
+2. Both sentiment and topic classification show moderate performance
+3. Main challenges:
+   - Neutral sentiment is hardest to classify (subtle language)
+   - Content and Topic overlap (e.g., 'course content' vs 'technical')
+   - Limited dataset size (40 examples) restricts model learning
+
+Improvement Suggestions:
+1. Collect more data (especially neutral examples)
+2. Use word embeddings (Word2Vec, FastText) for better multilingual handling
+3. Fine-tune a multilingual transformer (XLM-R, mBERT)
+4. Create clearer category definitions and annotator guidelines
+5. Consider using an ensemble of multiple models
